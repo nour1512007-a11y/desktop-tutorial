@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | FLORA</title>
+    <meta name="description" content="Send FLORA a question or a custom bouquet request.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">FLORA.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <a href="cart.html" class="cart">Cart (0)</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="section-heading">
+                <h1>Contact Us</h1>
+                <p>Ask a question or request a custom bouquet.</p>
+            </div>
+
+            <form class="validate" data-success="Thank you! Your message has been received." novalidate>
+
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name">
+                    <small class="error"></small>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email">
+                    <small class="error"></small>
+                </div>
+
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4"></textarea>
+                    <small class="error"></small>
+                </div>
+
+                <button type="submit" class="shop-btn">Send Message</button>
+                <p class="success"></p>
+            </form>
+        </section>
+         <script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,418 @@
+/* =============================
+   1. الألوان والخطوط
+============================= */
+
+:root {
+    --green: #2f4a3a;
+    --rose: #b83f5e;
+    --blush: #fbeef0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Trebuchet MS", sans-serif;
+    color: #33302f;
+    background: #fffafa;
+    line-height: 1.7;
+}
+
+main {
+    flex: 1;
+}
+
+h1,
+h2,
+h3,
+.logo {
+    font-family: Georgia, serif;
+    color: var(--green);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2.6rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* =============================
+   2. شريط التنقل
+============================= */
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 8%;
+    background: white;
+    box-shadow: 0 2px 12px #0000000f;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.active {
+    color: var(--rose);
+    border-bottom: 2px solid var(--rose);
+}
+
+.menu-btn {
+    display: none;
+}
+
+
+/* =============================
+   3. العناوين والواجهة
+============================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.subtitle {
+    color: var(--rose);
+    letter-spacing: 2px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background: var(--blush);
+}
+
+.hero h1 span {
+    display: block;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 200px 200px 12px 12px;
+}
+
+
+/* =============================
+   4. الأزرار
+============================= */
+
+.shop-btn,
+.add-to-cart,
+.newsletter button,
+.menu-btn,
+.filter {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 1px solid var(--green);
+    border-radius: 30px;
+    background: var(--green);
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.shop-btn,
+.add-to-cart {
+    margin-top: 14px;
+}
+
+.shop-btn:hover,
+.add-to-cart:hover,
+.newsletter button:hover {
+    background: var(--rose);
+    border-color: var(--rose);
+}
+
+
+/* =============================
+   5. الكروت
+============================= */
+
+.category-list,
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.info-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.category-card,
+.product-card,
+.info-card {
+    background: white;
+    padding: 16px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 6px 20px #0000000f;
+}
+
+.category-card img,
+.product-card img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: var(--rose);
+    font-weight: bold;
+}
+
+.about-preview,
+.newsletter {
+    text-align: center;
+}
+
+.about-preview,
+.reviews {
+    background: var(--blush);
+}
+
+.about-text,
+.story,
+.faq {
+    max-width: 800px;
+    margin: auto;
+}
+
+
+/* =============================
+   6. الفورمز
+============================= */
+
+.validate {
+    max-width: 600px;
+    margin: auto;
+    padding: 32px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 6px 24px #00000014;
+}
+
+.field {
+    margin-bottom: 14px;
+}
+
+.field label {
+    display: block;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.newsletter input {
+    max-width: 320px;
+    margin: 12px 6px;
+}
+
+.error {
+    color: #b00020;
+}
+
+.invalid {
+    border-color: #b00020;
+}
+
+.success {
+    color: var(--green);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+/* =============================
+   7. المتجر والأسئلة والسلة
+============================= */
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#search {
+    max-width: 260px;
+}
+
+.filter {
+    background: white;
+    color: var(--green);
+}
+
+.filter.selected {
+    background: var(--green);
+    color: white;
+}
+
+.faq-item {
+    border-bottom: 1px solid #ddd;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    background: none;
+    text-align: left;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#cart-items,
+#cart-total {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+
+/* =============================
+   8. الفوتر
+============================= */
+
+footer {
+    background: var(--green);
+    color: white;
+    padding: 40px 8% 16px;
+}
+
+footer h2,
+footer h3 {
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-links a {
+    display: block;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 24px;
+}
+
+
+/* =============================
+   9. التابلت والموبايل
+============================= */
+
+@media (max-width: 900px) {
+
+    .category-list,
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .category-list,
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
